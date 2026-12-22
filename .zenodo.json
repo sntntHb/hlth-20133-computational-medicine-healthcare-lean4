@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20133: Computational Medicine and Personalized Learning Health Systems",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20133: Computational Medicine Grand Challenges (Tourassi, Front. Med. Eng. 2023)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "computational-medicine",
+    "personalized-healthcare",
+    "learning-health-system",
+    "hlth-20133"
+  ]
+}
